@@ -1,0 +1,29 @@
+{
+	"name": "reel-maker",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "Script to vertical 9:16 explainer reel (Instagram/Shorts) with Remotion, offline Kokoro voice and word-synced captions",
+	"scripts": {
+		"build": "node scripts/build.mjs",
+		"stills": "node scripts/build.mjs --stills",
+		"studio": "node scripts/build.mjs --studio",
+		"new": "node scripts/new.mjs",
+		"sfx": "/home/sanskar/story-video/.venv/bin/python scripts/make_sfx.py",
+		"voices": "/home/sanskar/story-video/.venv/bin/python scripts/gemini_samples.py"
+	},
+	"dependencies": {
+		"@remotion/bundler": "4.0.532",
+		"@remotion/cli": "4.0.532",
+		"@remotion/google-fonts": "4.0.532",
+		"@remotion/layout-utils": "4.0.532",
+		"@remotion/renderer": "4.0.532",
+		"react": "19.3.0",
+		"react-dom": "19.3.0",
+		"remotion": "4.0.532"
+	},
+	"devDependencies": {
+		"@types/react": "19.3.0",
+		"typescript": "5.9.3"
+	}
+}

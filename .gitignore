@@ -1,0 +1,9 @@
+node_modules/
+out/
+public/reels/
+src/reels.generated.json
+.cache/
+.venv-tts/
+.env
+__pycache__/
+*.pyc
